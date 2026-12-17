@@ -82,7 +82,9 @@ func websocketURL(server string) (string, error) {
 	default:
 		return "", fmt.Errorf("unsupported server scheme %q", u.Scheme)
 	}
-	u.Path = strings.TrimRight(u.Path, "/") + "/ws"
+	if !strings.HasSuffix(u.Path, "/ws") {
+		u.Path = strings.TrimRight(u.Path, "/") + "/ws"
+	}
 	u.RawQuery = ""
 	return u.String(), nil
 }
