@@ -1,0 +1,10 @@
+AgentGoon WebSocket binary release
+=================================
+Agent name: agentgoon-linux-amd64
+Server name: agentgoon-server-linux-amd64
+
+Run agent:
+  ./agentgoon-linux-amd64
+
+Run server:
+  ./agentgoon-server-linux-amd64 -listen 0.0.0.0:9445
