@@ -1,0 +1,11 @@
+{
+  "name": "agentgoon",
+  "version": "1.0.0",
+  "channel": "stable",
+  "artifacts": {
+    "linux-amd64": {
+      "file": "releases/1.0.0/agentgoon-linux-amd64",
+      "sha256": "89b5c9185453f95720398394b69dd5af60c6de30e44ffba0016b9530fb3f709f"
+    }
+  }
+}
